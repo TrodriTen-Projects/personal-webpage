@@ -15,7 +15,7 @@ export const SERVICIOS_EN: ServicioDetalle[] = [
     nombre: 'Audit and compliance: ISO 27001, NIST and SOC 2',
     metaTitle: 'ISO 27001, NIST & SOC 2 audit readiness in Bogotá | Tomás Rodríguez',
     metaDescription:
-      'I get your company ready for an information security audit: gap analysis, policies, evidence and a remediation plan against ISO 27001, NIST and SOC 2. Based in Bogotá.',
+      'I get your company ready for an information security audit: gap analysis, policies, evidence and a remediation plan against ISO 27001, NIST and SOC 2.',
     resumen: 'I get your company ready for an information security audit and organize what you already do against the framework you are being asked for.',
     resuelve: [
       'When a client, an investor or a regulator asks for evidence of how you protect information, technology is rarely what is missing: order is. There are controls that exist but nobody wrote down, owners that were never assigned and evidence scattered across emails.',
@@ -91,7 +91,7 @@ export const SERVICIOS_EN: ServicioDetalle[] = [
     nombre: 'Defensive security for your company',
     metaTitle: 'Defensive security for companies in Bogotá | Tomás Rodríguez',
     metaDescription:
-      'I review how exposed your company is, close what is most urgent and make clear what gets monitored and how to respond: vulnerability analysis, hardening and risk management. Based in Bogotá.',
+      'I review how exposed your company is, close what is most urgent and make clear what gets monitored and how to respond: vulnerabilities, hardening and risk.',
     resumen: 'I review how exposed your company is, close what is most urgent and make clear what gets monitored and what to do if something happens.',
     resuelve: [
       'An incident does not need a sophisticated technique. A reused password, an unpatched machine or an access nobody closed when someone left the company is enough.',
@@ -186,7 +186,7 @@ export const SERVICIOS_EN: ServicioDetalle[] = [
     nombre: 'Secure network architecture',
     metaTitle: 'Secure network design for companies in Bogotá | Tomás Rodríguez',
     metaDescription:
-      'I design and organize your company network so it is secure and can grow: segmentation, rules between segments, cloud connectivity and clear documentation. Based in Bogotá.',
+      'I design and organize your company network so it is secure and can grow: segmentation, rules between segments, cloud connectivity and documentation.',
     resumen: 'I design and organize your company network so it is secure from the start and can grow without being rebuilt.',
     resuelve: [
       'Many company networks were built so that everything would work, not so that it would be secure: computers, servers, cameras, printers and guests share the same space and can see each other. If one device is compromised, the rest is within reach.',

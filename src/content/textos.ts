@@ -144,7 +144,7 @@ export const TEXTOS: Record<Locale, TextosContenido> = {
       titulo: 'Find your case',
       texto: 'Situations that keep coming up in companies, said the way they are said at the office, and what can be done about each one.',
       metaTitle: 'Common security problems in companies | Tomás Rodríguez',
-      metaDescription: 'You are getting audited, a client asks for ISO 27001, you do not know how exposed your company is, or your team repeats tasks by hand: find your case and what to do.',
+      metaDescription: 'You are getting audited, a client asks for ISO 27001, you do not know how exposed your company is, or your team repeats manual tasks: find your case.',
       ver: 'See the cases',
     },
     hubGuias: {

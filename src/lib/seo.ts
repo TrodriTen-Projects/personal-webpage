@@ -19,7 +19,31 @@ export interface SeoInput {
   image: { path: string; alt: string };
 }
 
+/** Largo del título que un buscador suele mostrar completo. */
+const MAX_TITULO = 60;
+/** Las firmas con que terminan los títulos, de la más larga a la más corta. */
+const FIRMAS = [' | Tomás Rodríguez · trodri.ten', ' | Tomás Rodríguez', ' · trodri.ten', ' | trodri.ten'];
+
+/** Si el título no cabe, cambia la firma por una más corta; si tampoco cabe, la quita. */
+export function tituloQueCabe(title: string): string {
+  if (title.length <= MAX_TITULO) return title;
+  const firma = FIRMAS.find((f) => title.endsWith(f));
+  if (!firma) return title;
+  const base = title.slice(0, -firma.length);
+  // La firma corta conserva el separador de la original.
+  const cortas = firma.startsWith(' |') ? [' | Tomás Rodríguez', ' | trodri.ten'] : [' · trodri.ten'];
+  for (const corta of cortas) {
+    if (corta.length < firma.length && (base + corta).length <= MAX_TITULO) return base + corta;
+  }
+  return base;
+}
+
 export function routeSeo(pathname: string): SeoInput {
+  const seo = seoDeRuta(pathname);
+  return { ...seo, title: tituloQueCabe(seo.title) };
+}
+
+function seoDeRuta(pathname: string): SeoInput {
   const path = normalizePath(pathname);
   const lang = localeDe(path);
   const id = idDe(path);
