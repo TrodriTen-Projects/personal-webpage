@@ -1,4 +1,4 @@
-Contact: mailto:trodriguezpena@gmail.com
+Contact: mailto:web@trodriten.com
 Expires: 2027-12-31T23:59:59.000Z
 Preferred-Languages: es, en
-Canonical: https://www.trodriten.com/.well-known/security.txt
+Canonical: https://web.trodriten.com/.well-known/security.txt

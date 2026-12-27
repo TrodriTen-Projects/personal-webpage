@@ -1,0 +1,208 @@
+{
+  "id": "mfa",
+  "servicio": "defensiva",
+  "es": {
+    "slug": "verificacion-en-dos-pasos-mfa-que-es-y-cual-usar",
+    "titulo": "Verificación en dos pasos: qué es, qué métodos hay y cuál usar",
+    "subtitulo": "La medida que más cuentas salva y la que más se activa a medias",
+    "metaTitle": "Verificación en dos pasos (MFA): cuál usar | Tomás Rodríguez",
+    "metaDescription": "Qué es la verificación en dos pasos o MFA, en qué se diferencian el SMS, las apps de códigos, las llaves físicas y las passkeys, y cómo activarla bien.",
+    "pilar": "Ciberseguridad",
+    "intro": "Una contraseña puede ser larga, única y estar bien guardada, y aun así terminar en manos de otra persona: basta una filtración en un servicio que usas o un correo falso bien hecho. La verificación en dos pasos existe para que esa contraseña robada no alcance para entrar.",
+    "secciones": [
+      {
+        "titulo": "Qué es y por qué una contraseña ya no alcanza",
+        "parrafos": [
+          "La verificación en dos pasos pide una segunda prueba además de la contraseña. También la vas a ver como 2FA o como MFA, autenticación multifactor. La idea es combinar cosas de distinta naturaleza: algo que sabes, como la contraseña; algo que tienes, como tu teléfono o una llave; y algo que eres, como tu huella.",
+          "El punto es que robar dos cosas distintas es mucho más difícil que robar una. Quien consigue tu contraseña en una filtración no tiene tu teléfono. Quien te quita el teléfono no sabe tu contraseña.",
+          "No todos los segundos pasos protegen igual. Elegir bien el método importa tanto como activarlo."
+        ]
+      },
+      {
+        "titulo": "Los métodos, del más débil al más fuerte",
+        "parrafos": [
+          "Cualquier segundo paso es mejor que ninguno. Dicho eso, este es el orden en que yo los pondría:"
+        ],
+        "lista": [
+          "Código por SMS o por llamada. Es el más fácil de activar y el más frágil: el número se puede duplicar con un cambio de SIM fraudulento y el código se puede pedir con un engaño por teléfono.",
+          "Código por correo. Sirve solo si ese correo tiene, a su vez, una buena protección. Si alguien entra al correo, entra a todo lo demás.",
+          "App de autenticación. Genera en tu teléfono un código que suele cambiar cada 30 segundos y no depende de la señal ni del operador. Es un buen mínimo para casi todo.",
+          "Notificación de aprobación. Te llega un aviso y tocas aceptar. Es cómoda, pero se presta para el cansancio: te llenan de avisos hasta que aceptas uno. Úsala cuando te pida confirmar un número que ves en pantalla.",
+          "Llave de seguridad física. Un dispositivo que conectas o acercas al equipo. Solo responde al sitio real, así que una página falsa no puede usarla.",
+          "Passkey. La misma idea de la llave, guardada en tu teléfono o tu computador y protegida con tu huella, tu rostro o tu PIN."
+        ]
+      },
+      {
+        "titulo": "Qué es una passkey y por qué resiste el phishing",
+        "parrafos": [
+          "Una passkey es una credencial que reemplaza la contraseña. Al crearla, tu dispositivo genera un par de claves: una privada, que el sitio nunca recibe, y una pública, que el sitio guarda. Para entrar, el sitio envía un reto y tu dispositivo lo firma después de pedirte la huella, el rostro o el PIN.",
+          "Lo importante para la seguridad es que la passkey queda atada a la dirección del sitio donde se creó. Si alguien te manda a una página falsa que imita a tu banco, el dispositivo no encuentra una credencial para esa dirección y no hay nada que entregar. Con un código de seis dígitos pasa lo contrario: tú lo escribes donde te lo pidan, sea el sitio real o la copia.",
+          "Por eso se dice que las llaves físicas y las passkeys son resistentes al phishing. No dependen de que tú notes el engaño."
+        ]
+      },
+      {
+        "titulo": "Cómo la activaría en una empresa",
+        "parrafos": [
+          "En una empresa el error típico es activarla donde es fácil y dejar por fuera lo que más importa. Este es el orden que sigo:"
+        ],
+        "lista": [
+          "Primero el correo y el proveedor de identidad. Quien controla el correo puede restablecer casi todas las demás contraseñas.",
+          "Después las cuentas de administrador, sin excepciones, y con el método más fuerte que el sistema permita.",
+          "Luego todo acceso desde fuera de la oficina: VPN, escritorio remoto y consolas en la nube.",
+          "Después las aplicaciones con dinero o datos sensibles: banca, nómina, contabilidad, CRM.",
+          "Por último, el resto de los usuarios y servicios, con una fecha límite escrita."
+        ]
+      },
+      {
+        "titulo": "Los errores más comunes",
+        "parrafos": [
+          "Tener la opción encendida no es lo mismo que estar protegido. Estos son los huecos que suelen quedar:"
+        ],
+        "lista": [
+          "Dejar el SMS como método de respaldo en una cuenta que ya tiene uno más fuerte. El atacante usa el más débil.",
+          "Cuentas compartidas o de servicio sin segundo paso, porque no son de nadie.",
+          "Protocolos antiguos de correo que no piden el segundo paso y siguen habilitados.",
+          "Códigos de respaldo guardados en una nota del mismo teléfono, o que nadie guardó.",
+          "Aprobar avisos por costumbre. Si te llega una solicitud que no iniciaste, alguien tiene tu contraseña: recházala y cámbiala."
+        ]
+      },
+      {
+        "titulo": "Qué hacer antes de perder el teléfono",
+        "parrafos": [
+          "El segundo paso falla el día que cambias de teléfono o lo pierdes, si no lo preparaste. Hazlo ahora, que tienes acceso.",
+          "Descarga los códigos de respaldo de tus cuentas principales y guárdalos fuera del teléfono, impresos o en un gestor de contraseñas. Registra más de un método fuerte cuando el servicio lo permita, por ejemplo dos llaves o una passkey en dos dispositivos. Y antes de formatear o vender un equipo, pasa la app de autenticación al nuevo.",
+          "En una empresa, define por escrito cómo se recupera el acceso de un empleado y quién lo aprueba. Ese procedimiento es justo lo que un atacante va a intentar usar, haciéndose pasar por alguien que perdió su teléfono."
+        ]
+      }
+    ],
+    "cierre": "Si solo vas a hacer una cosa hoy, activa una app de autenticación o una passkey en tu correo principal y guarda los códigos de respaldo. Es media hora, y es la diferencia entre una contraseña filtrada y una cuenta perdida.",
+    "preguntas": [
+      {
+        "pregunta": "¿Verificación en dos pasos, 2FA y MFA son lo mismo?",
+        "respuesta": "En la práctica, sí. 2FA habla de dos factores y MFA de dos o más. Los servicios usan los nombres de forma intercambiable para referirse a pedir algo más que la contraseña."
+      },
+      {
+        "pregunta": "¿El código por SMS es inseguro?",
+        "respuesta": "Es el método más débil, pero es mejor que no tener ninguno. Si un servicio solo ofrece SMS, actívalo. Si ofrece app de autenticación, llave o passkey, usa esas y quita el SMS como respaldo."
+      },
+      {
+        "pregunta": "¿Me pueden robar la cuenta aunque tenga verificación en dos pasos?",
+        "respuesta": "Sí. Una página falsa puede pedirte la contraseña y el código y usarlos en el momento, o un programa malicioso puede robar la sesión ya iniciada. Las llaves físicas y las passkeys resisten el primer caso."
+      },
+      {
+        "pregunta": "¿Qué app de autenticación debo usar?",
+        "respuesta": "Cualquiera reconocida que genere códigos temporales. Fíjate en que te deje hacer copia de seguridad o pasar las cuentas a otro teléfono, y protege la app con el bloqueo del dispositivo."
+      },
+      {
+        "pregunta": "¿Vale la pena una llave de seguridad física?",
+        "respuesta": "Para cuentas de administrador, correo principal y accesos con dinero, sí. Compra dos, registra ambas y guarda una en un lugar seguro como respaldo."
+      },
+      {
+        "pregunta": "¿ISO 27001 o SOC 2 exigen verificación en dos pasos?",
+        "respuesta": "No nombran una tecnología concreta, pero piden autenticación acorde con el riesgo. En una auditoría se espera verla, como mínimo, en accesos de administrador, accesos remotos y sistemas con información sensible."
+      }
+    ]
+  },
+  "en": {
+    "slug": "two-step-verification-mfa-what-it-is-and-which-to-use",
+    "titulo": "Two-step verification: what it is, the methods and which one to use",
+    "subtitulo": "The measure that saves the most accounts, and the one most often turned on halfway",
+    "metaTitle": "Two-step verification (MFA): which to use | Tomás Rodríguez",
+    "metaDescription": "What two-step verification or MFA is, how SMS codes, authenticator apps, security keys and passkeys differ, and how to turn it on properly.",
+    "pilar": "Cybersecurity",
+    "intro": "A password can be long, unique and well stored, and still end up in someone else's hands: all it takes is a breach at a service you use or a well-made fake email. Two-step verification exists so that a stolen password is not enough to get in.",
+    "secciones": [
+      {
+        "titulo": "What it is and why a password is no longer enough",
+        "parrafos": [
+          "Two-step verification asks for a second proof on top of the password. You will also see it as 2FA or as MFA, multi-factor authentication. The idea is to combine things of a different nature: something you know, like the password; something you have, like your phone or a key; and something you are, like your fingerprint.",
+          "The point is that stealing two different things is much harder than stealing one. Whoever gets your password from a breach does not have your phone. Whoever takes your phone does not know your password.",
+          "Not every second step protects equally. Choosing the method well matters as much as turning it on."
+        ]
+      },
+      {
+        "titulo": "The methods, from weakest to strongest",
+        "parrafos": [
+          "Any second step is better than none. That said, this is the order I would put them in:"
+        ],
+        "lista": [
+          "Code by SMS or phone call. The easiest to turn on and the most fragile: the number can be duplicated through a fraudulent SIM swap, and the code can be requested through a phone scam.",
+          "Code by email. It only helps if that mailbox is itself well protected. If someone gets into the email, they get into everything else.",
+          "Authenticator app. It generates a code on your phone that usually changes every 30 seconds and does not depend on signal or on the carrier. A good minimum for almost everything.",
+          "Approval notification. You get a prompt and tap accept. It is convenient, but it invites fatigue: you are flooded with prompts until you accept one. Use it when it asks you to confirm a number shown on screen.",
+          "Physical security key. A device you plug in or tap against your computer or phone. It only answers to the real site, so a fake page cannot use it.",
+          "Passkey. The same idea as the key, stored on your phone or computer and protected by your fingerprint, your face or your PIN."
+        ]
+      },
+      {
+        "titulo": "What a passkey is and why it resists phishing",
+        "parrafos": [
+          "A passkey is a credential that replaces the password. When you create it, your device generates a pair of keys: a private one, which the site never receives, and a public one, which the site stores. To sign in, the site sends a challenge and your device signs it after asking for your fingerprint, face or PIN.",
+          "What matters for security is that the passkey is bound to the address of the site where it was created. If someone sends you to a fake page that imitates your bank, the device finds no credential for that address and there is nothing to hand over. A six-digit code works the other way: you type it wherever you are asked, whether that is the real site or the copy.",
+          "That is why security keys and passkeys are called phishing-resistant. They do not depend on you noticing the trick."
+        ]
+      },
+      {
+        "titulo": "How I would roll it out in a company",
+        "parrafos": [
+          "In a company, the typical mistake is turning it on where it is easy and leaving out what matters most. This is the order I follow:"
+        ],
+        "lista": [
+          "First, email and the identity provider. Whoever controls the mailbox can reset almost every other password.",
+          "Then administrator accounts, with no exceptions, and with the strongest method the system allows.",
+          "Next, every access from outside the office: VPN, remote desktop and cloud consoles.",
+          "After that, applications holding money or sensitive data: banking, payroll, accounting, CRM.",
+          "Finally, the remaining users and services, with a written deadline."
+        ]
+      },
+      {
+        "titulo": "The most common mistakes",
+        "parrafos": [
+          "Having the option switched on is not the same as being protected. These are the gaps that tend to remain:"
+        ],
+        "lista": [
+          "Leaving SMS as the backup method on an account that already has a stronger one. The attacker uses the weakest.",
+          "Shared or service accounts with no second step, because they belong to nobody.",
+          "Legacy email protocols that do not ask for the second step and are still enabled.",
+          "Backup codes saved in a note on the same phone, or never saved at all.",
+          "Approving prompts out of habit. If you get a request you did not start, someone has your password: reject it and change the password."
+        ]
+      },
+      {
+        "titulo": "What to do before you lose your phone",
+        "parrafos": [
+          "The second step fails the day you change phones or lose yours, if you did not prepare. Do it now, while you have access.",
+          "Download the backup codes for your main accounts and keep them off the phone, printed or in a password manager. Register more than one strong method when the service allows it, for example two keys or a passkey on two devices. And before wiping or selling a device, move the authenticator app to the new one.",
+          "In a company, write down how an employee's access is recovered and who approves it. That procedure is exactly what an attacker will try to use, posing as someone who lost their phone."
+        ]
+      }
+    ],
+    "cierre": "If you only do one thing today, turn on an authenticator app or a passkey for your main email account and save the backup codes. It takes half an hour, and it is the difference between a leaked password and a lost account.",
+    "preguntas": [
+      {
+        "pregunta": "Are two-step verification, 2FA and MFA the same thing?",
+        "respuesta": "In practice, yes. 2FA refers to two factors and MFA to two or more. Services use the names interchangeably to mean asking for something beyond the password."
+      },
+      {
+        "pregunta": "Is the SMS code insecure?",
+        "respuesta": "It is the weakest method, but it is better than having none. If a service only offers SMS, turn it on. If it offers an authenticator app, a key or a passkey, use those and remove SMS as the backup."
+      },
+      {
+        "pregunta": "Can my account be stolen even with two-step verification?",
+        "respuesta": "Yes. A fake page can ask for your password and your code and use them on the spot, or malicious software can steal a session that is already signed in. Security keys and passkeys resist the first case."
+      },
+      {
+        "pregunta": "Which authenticator app should I use?",
+        "respuesta": "Any well-known one that generates temporary codes. Check that it lets you back up or move your accounts to another phone, and protect the app with the device lock."
+      },
+      {
+        "pregunta": "Is a physical security key worth it?",
+        "respuesta": "For administrator accounts, your main email and access involving money, yes. Buy two, register both and keep one in a safe place as a backup."
+      },
+      {
+        "pregunta": "Do ISO 27001 or SOC 2 require two-step verification?",
+        "respuesta": "They do not name a specific technology, but they ask for authentication that matches the risk. In an audit it is expected, at a minimum, on administrator access, remote access and systems with sensitive information."
+      }
+    ]
+  }
+}

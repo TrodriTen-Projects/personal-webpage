@@ -1,6 +1,5 @@
-# Keeps dependencies patched over time - closes the long tail of H-02
-# (e.g. the vite/esbuild dev-toolchain advisory) via reviewable PRs you can
-# test before merging, instead of a risky one-shot major bump.
+# Mantiene las dependencias al día con solicitudes de cambio que se pueden
+# revisar y probar antes de aceptar.
 version: 2
 updates:
   - package-ecosystem: npm

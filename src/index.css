@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+/*
+ * trodri.ten · sistema de marca «El punto» (manual v0.2).
+ * Cuatro tonos: negro, amarillo, hueso y ocre. Dos mundos: Tech (negro) y Vida (amarillo).
+ * El amarillo nunca es texto sobre hueso (1,2:1): para eso está el ocre.
+ */
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  src: url("./assets/fonts/archivo.woff2") format("woff2");
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url("./assets/fonts/jetbrains-mono.woff2") format("woff2");
+}
+
+@theme static {
+  --color-negro: #0b0b0c;
+  --color-negro-suave: #161617;
+  --color-amarillo: #ffd700;
+  --color-amarillo-hondo: #f0c500;
+  --color-hueso: #f1ecdf;
+  --color-ocre: #7a5c00;
+  /* Colores de mundo: cambian con data-mundo */
+  --color-fondo: var(--fondo);
+  --color-texto: var(--texto);
+  --color-acento: var(--acento);
+  --color-tarjeta: var(--tarjeta);
+  --color-sobre-acento: var(--sobre-acento);
+  --font-sans: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --radius-tarjeta: 14px;
+}
+
+/* ---------- mundos ---------- */
+:root,
+[data-mundo="tech"] {
+  --fondo: #0b0b0c;
+  --texto: #f1ecdf;
+  --acento: #ffd700;
+  --sobre-acento: #0b0b0c;
+  --tarjeta: #161617;
+  --punto: #ffd700;
+  --palabra: #161617;
+  --linea: rgb(241 236 223 / 0.16);
+}
+[data-mundo="vida"] {
+  --fondo: #ffd700;
+  --texto: #0b0b0c;
+  --acento: #0b0b0c;
+  --sobre-acento: #ffd700;
+  --tarjeta: #f1ecdf;
+  --punto: #0b0b0c;
+  --palabra: #f0c500;
+  --linea: rgb(11 11 12 / 0.22);
+}
+
+/* Los colores de mundo de Tailwind se vuelven a resolver en cada mundo:
+   declarados solo en :root tomarían siempre los valores de Tech. */
+[data-mundo] {
+  --color-fondo: var(--fondo);
+  --color-texto: var(--texto);
+  --color-acento: var(--acento);
+  --color-tarjeta: var(--tarjeta);
+  --color-sobre-acento: var(--sobre-acento);
+}
+
+html { background: #0b0b0c; scroll-behavior: smooth; }
+html:has([data-mundo="vida"]) { background: #ffd700; }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+.mundo { background: var(--fondo); color: var(--texto); }
+:focus-visible { outline: 2px solid var(--texto); outline-offset: 3px; border-radius: 6px; }
+::selection { background: var(--acento); color: var(--sobre-acento); }
+
+/* ---------- piezas de marca ---------- */
+.punto { display: inline-block; width: 0.21em; height: 0.21em; border-radius: 50%; background: var(--punto); margin-left: 0.07em; }
+.etiqueta { font-family: var(--font-mono); font-weight: 600; font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; }
+.titulo { font-weight: 800; font-stretch: 106%; letter-spacing: -0.015em; line-height: 1.04; }
+.palabra-gigante {
+  font-weight: 900; font-stretch: 118%; letter-spacing: -0.03em; line-height: 0.82;
+  font-size: clamp(7rem, 27vw, 25rem); color: var(--palabra); white-space: nowrap; user-select: none;
+}
+.borde { border: 1.5px solid var(--linea); }
+/* Velo del hero: del color del mundo, denso abajo (donde va el texto) y transparente arriba. */
+.velo-hero { background: linear-gradient(to top, var(--fondo) 0%, var(--fondo) 16%, color-mix(in srgb, var(--fondo) 84%, transparent) 44%, color-mix(in srgb, var(--fondo) 40%, transparent) 70%, transparent 100%); }
+.tarjeta { background: var(--tarjeta); border-radius: var(--radius-tarjeta); transition: transform 300ms cubic-bezier(0.4, 0, 0.2, 1), border-color 300ms; }
+.tarjeta-viva:hover { transform: translateY(-4px); }
+.tarjeta-viva .punto-tarjeta { transition: transform 300ms cubic-bezier(0.34, 1.56, 0.64, 1); }
+.tarjeta-viva:hover .punto-tarjeta { transform: scale(1.6); }
+
+/* ---------- movimiento ---------- */
+@keyframes flotar { 0%, 100% { transform: translate3d(0, 0, 0) rotate(var(--giro, 0deg)); } 50% { transform: translate3d(0, -14px, 0) rotate(calc(var(--giro, 0deg) + 3deg)); } }
+.flota { animation: flotar var(--dur, 7s) ease-in-out infinite; animation-delay: var(--desfase, 0s); will-change: transform; }
+@keyframes latir { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.035); } }
+.late { animation: latir 6s ease-in-out infinite; }
+
+.revela { opacity: 0; transform: translateY(18px); transition: opacity 600ms ease, transform 600ms cubic-bezier(0.2, 0.7, 0.2, 1); transition-delay: var(--retraso, 0ms); }
+.revela.visible { opacity: 1; transform: none; }
+
+/* Momento firma: el mundo nuevo se abre desde el punto del interruptor. */
+::view-transition-old(root) { animation: none; }
+::view-transition-new(root) { animation: abrir-mundo 560ms cubic-bezier(0.4, 0, 0.2, 1) both; }
+@keyframes abrir-mundo {
+  from { clip-path: circle(0 at var(--vt-x, 50%) var(--vt-y, 0px)); }
+  to { clip-path: circle(150vmax at var(--vt-x, 50%) var(--vt-y, 0px)); }
+}
+
+/* Línea de tiempo: la línea crece con el scroll (la mide useLinea). */
+.linea-base { background: var(--linea); }
+.linea-viva { background: var(--acento); transform-origin: top; transform: scaleY(var(--avance, 0)); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .flota, .late { animation: none; }
+  .revela { opacity: 1; transform: none; transition: none; }
+  .tarjeta, .tarjeta-viva .punto-tarjeta { transition: none; }
+  ::view-transition-new(root) { animation: none; }
+  .linea-viva { transform: none; }
+}
