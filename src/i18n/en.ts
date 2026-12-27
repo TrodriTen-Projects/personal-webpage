@@ -1,0 +1,166 @@
+import type { Dict } from './es';
+
+/** English copy. Facts come from the December 2026 CV. */
+export const en: Dict = {
+  marca: { nombre: 'Tomás Rodríguez', cargo: 'Cybersecurity Engineer', ciudad: 'Bogotá, Colombia' },
+  nav: {
+    inicio: 'Home', sobre: 'About', experiencia: 'Experience', proyectos: 'Projects', educacion: 'Education',
+    publicaciones: 'Publications', servicios: 'Services', contacto: 'Contact', privacidad: 'Privacy policy', vida: 'Life',
+    vidaInicio: 'Home', bitacora: 'Journal', proceso: 'Process', uso: 'What I use',
+    secciones: 'Site sections', idioma: 'Español', idiomaLargo: 'View the site in Spanish', saltar: 'Skip to content',
+    mundoTech: 'Tech', mundoVida: 'Life', mundo: 'Switch between Tech and Life',
+  },
+  seo: {
+    inicio: { title: 'Cybersecurity engineer in Bogotá | Tomás Rodríguez · trodri.ten', description: 'Tomás Rodríguez, cybersecurity engineer in Bogotá: defensive security, ISO 27001 and SOC 2 audit readiness, networks and development. Plus guides on cybersecurity, AI and post-quantum cryptography.' },
+    vida: { title: 'Life · tomás.rodríguez', description: 'The process of Tomás Rodríguez: routines, a day at his companies, jobs and university, and everything in between.' },
+    bitacora: { title: 'Journal · tomás.rodríguez', description: 'Writing, full days and photos from the process of Tomás Rodríguez.' },
+    proceso: { title: 'Process · tomás.rodríguez', description: 'The routines and challenges of Tomás Rodríguez: what he does, how he adjusts it and how it is going.' },
+    uso: { title: 'What I use · tomás.rodríguez', description: 'The gear, apps, books and courses Tomás Rodríguez uses.' },
+    sobre: { title: 'About · trodri.ten', description: 'Who Tomás Rodríguez is: cybersecurity engineer, master’s student and tech content creator.' },
+    experiencia: { title: 'Experience · trodri.ten', description: 'Career timeline of Tomás Rodríguez: research, compliance, security infrastructure, development and teaching.' },
+    proyectos: { title: 'Projects · trodri.ten', description: 'Websites and systems Tomás Rodríguez has built for clients.' },
+    educacion: { title: 'Education and certifications · trodri.ten', description: 'Tomás Rodríguez’s education at Universidad de los Andes and his cloud, AI and cybersecurity certifications.' },
+    publicaciones: { title: 'Publications · trodri.ten', description: 'Research on artificial intelligence applied to health co-authored by Tomás Rodríguez.' },
+    servicios: { title: 'Cybersecurity and development services in Bogotá | Tomás Rodríguez', description: 'Defensive security, audit and compliance (ISO 27001, NIST, SOC 2), network architecture and custom software development, with Tomás Rodríguez in Bogotá.' },
+    contacto: { title: 'Contact · trodri.ten', description: 'Reach Tomás Rodríguez on WhatsApp, email, LinkedIn or Instagram.' },
+    privacidad: { title: 'Privacy and cookie policy · trodri.ten', description: 'What data Tomás Rodríguez’s site processes, what for, who it is shared with, which cookies it uses and how to exercise your rights (Law 1581, GDPR and CCPA).' },
+    noEncontrada: { title: 'Page not found · trodri.ten', description: 'The page you are looking for does not exist or has moved.' },
+  },
+  tech: {
+    palabra: 'TECH',
+    etiqueta: 'Tomás Rodríguez · Cybersecurity Engineer',
+    titulo: 'Technology, explained while I build it',
+    texto: 'I talk about cybersecurity, artificial intelligence, development and post-quantum cryptography, and about finding your way into tech.',
+    seguir: 'Follow me on Instagram',
+    servicios: 'My services',
+    pilaresEtiqueta: 'What I talk about',
+    pilaresTitulo: 'Four topics, one craft',
+    seguirEtiqueta: 'Where to follow',
+    seguirTitulo: 'The content lives on social media',
+    trayectoriaEtiqueta: 'Career',
+    trayectoriaTitulo: 'Most recent',
+    verLinea: 'See the full timeline',
+  },
+  pilares: [
+    { id: 'ciberseguridad', nombre: 'Cybersecurity', texto: 'Defense, offense, compliance, networks and secure cloud.', objeto: 'candado' },
+    { id: 'ia', nombre: 'Artificial intelligence', texto: 'Models, agents and automation, applied to security and to my own projects.', objeto: 'nodos' },
+    { id: 'desarrollo', nombre: 'Development', texto: 'Apps, automations and tools, and how I built them.', objeto: 'llaves' },
+    { id: 'poscuantica', nombre: 'Post-quantum', texto: 'Post-quantum cryptography: what changes, why it matters and how to prepare.', objeto: 'reticula' },
+  ],
+  vida: {
+    palabra: 'LIFE',
+    etiqueta: 'Tomás Rodríguez · Away from the screen',
+    titulo: 'The process, week by week',
+    texto: 'What I do to get better, told as it happens: what works and what does not.',
+    seguir: 'See it on Instagram',
+    pilaresEtiqueta: 'What it is about',
+    pilaresTitulo: 'Four ways to tell it',
+    pilares: [
+      { nombre: 'My process', texto: 'Getting better physically, mentally and in what I know.' },
+      { nombre: 'Routines', texto: 'Training, study, rest and habits.' },
+      { nombre: 'A day at…', texto: 'My companies, my jobs and university, from the inside.' },
+      { nombre: 'Everything else', texto: 'What I set up, what I try and what catches my eye.' },
+    ],
+    nota: 'This side lives on Instagram. Photos and a log will show up here once they exist.',
+    ahora: { id: 'ahora', etiqueta: 'Now', titulo: 'What I am up to', vacio: 'I have not written this part yet.', actualizado: 'Updated' },
+    seccionesEtiqueta: 'Where to start',
+    seccionesTitulo: 'Everything on this side',
+    abrir: 'Open',
+    grupos: {
+      bitacora: {
+        palabra: 'LOG', etiqueta: 'Journal', titulo: 'What I am telling',
+        texto: 'What I write, the days I document and the photos of the process.',
+        partes: [
+          { id: 'escritos', nombre: 'Writing', texto: 'Long pieces on what I am learning and how I am doing it.', vacio: 'No pieces published yet.' },
+          { id: 'un-dia-en', nombre: 'A day at…', texto: 'A full day from the inside: at my companies, at my jobs and at university.', vacio: 'No days published yet.' },
+          { id: 'fotos', nombre: 'Photos', texto: 'Real photos of the process. No generated images here.', vacio: 'No photos yet.' },
+        ],
+      },
+      proceso: {
+        palabra: 'STEPS', etiqueta: 'Process', titulo: 'What I do to get better',
+        texto: 'The routines I follow and the challenges I set myself, with their progress.',
+        partes: [
+          { id: 'rutinas', nombre: 'Routines', texto: 'Training, study, rest and habits: what I do and how I keep adjusting it.', vacio: 'No routines published yet.' },
+          { id: 'retos', nombre: 'Challenges', texto: 'Goals with a date and their progress, also when they do not work out.', vacio: 'No challenges published yet.' },
+        ],
+      },
+      uso: {
+        palabra: 'KIT', etiqueta: 'What I use', titulo: 'What I do it with',
+        texto: 'The gear and apps I use every day, and what I read and study.',
+        partes: [
+          { id: 'equipo', nombre: 'Gear and apps', texto: 'What I use to work, study and train.', vacio: 'Nothing on this list yet.' },
+          { id: 'biblioteca', nombre: 'Library', texto: 'Books, courses and channels that have helped me.', vacio: 'Nothing on this list yet.' },
+        ],
+      },
+    },
+  },
+  servicios: {
+    palabra: 'CRAFT', etiqueta: 'Services', titulo: 'How I can help',
+    texto: 'Services I provide directly. Tell me what you need and I will reply on WhatsApp.',
+    cta: 'Message me on WhatsApp',
+    items: [
+      { id: 'defensiva', titulo: 'Defensive Security', texto: 'Protecting systems and networks through robust defensive strategies and continuous monitoring.', whatsapp: 'Hi Tomás! I saw your website and I’m interested in your Defensive Security service. Can we talk?', objeto: 'candado' },
+      { id: 'grc', titulo: 'GRC & Auditing', texto: 'Ensuring regulatory compliance (ISO 27001, NIST, SOC 2) and aligning IT operations with business objectives.', whatsapp: 'Hi Tomás! I saw your website and I’m interested in your GRC & Auditing service. Can we talk?', objeto: 'llave' },
+      { id: 'redes', titulo: 'Network Architecture', texto: 'Designing scalable and secure communications infrastructure for modern and cloud environments.', whatsapp: 'Hi Tomás! I saw your website and I’m interested in your Network Architecture service. Can we talk?', objeto: 'procesador' },
+      { id: 'desarrollo', titulo: 'Software Development', texto: 'Building automated backends and integrating secure workflows with Python, FastAPI, and React.', whatsapp: 'Hi Tomás! I saw your website and I’m interested in your Software Development service. Can we talk?', objeto: 'tecla' },
+    ],
+  },
+  sobre: {
+    palabra: 'ABOUT', etiqueta: 'About', titulo: 'A cybersecurity engineer who teaches what he builds',
+    resumen: 'Cybersecurity Engineer and dual M.Sc. candidate in Information Security and IT Architecture, combining hands-on security infrastructure design with global GRC compliance (NIST, ISO, SOC 2). I have architected segmented on-premise networks, benchmarked hard real-time IoT middleware and built AI-driven solutions.',
+    habilidadesTitulo: 'What I do',
+    habilidades: [
+      { titulo: 'Regulations, GRC and Cloud', items: ['GRC', 'ISO 27001', 'NIST CSF', 'NIST 800-171', 'SOC 2 Type 1', 'Amazon Web Services'] },
+      { titulo: 'Cybersecurity and Networking', items: ['Offensive and defensive security', 'Vulnerability analysis', 'IT risk management', 'Communications infrastructure', 'Secure cloud architectures', 'Middleware', 'IoT'] },
+      { titulo: 'Languages', items: ['Spanish (native)', 'English (B2)'] },
+    ],
+  },
+  experiencia: {
+    palabra: 'PATH', etiqueta: 'Experience', titulo: 'Timeline', hoy: 'Present',
+    items: [
+      { cargo: 'Graduate Research Assistant', empresa: 'Universidad de los Andes', lugar: 'Bogotá', periodo: 'Aug 2026 · Present', texto: 'Architected a scalable IoT infrastructure using Data Distribution Service (DDS) middleware. Evaluated 6 leading DDS technologies through security and performance benchmarking, deploying advanced access controls while keeping hard real-time latency under 10 ms.' },
+      { cargo: 'Management Assessor', empresa: 'ControlCase LLC', lugar: 'United States, remote', periodo: 'Feb 2026 · Present', texto: 'Reviewed and updated GDPR-based and CCPA-based cybersecurity audit questions at a global level. Coordinated evidence review across HIPAA, SOC 2 Type 1, NIST & CMMC, ISO 27001 and NIST CSF audit engagements for worldwide clients.' },
+      { cargo: 'Security Infrastructure Engineer', empresa: 'Axenor Corporations', lugar: 'Bogotá, remote', periodo: 'Apr 2025 · Present', texto: 'Architected a secure-by-design on-premise network with 4 isolated VLANs to reduce the attack surface. Authored and enforced network policies and SOPs, standardizing firewall configurations and VPN implementations to maintain 99.9% uptime.' },
+      { cargo: 'Software Engineer', empresa: 'DISRUPTIA', lugar: 'Bogotá', periodo: 'Mar 2025 · May 2025', texto: 'Developed automated backends using FastAPI, PostgreSQL and Google Apps Script to manage form data, automate 700+ weekly emails and integrate workflows between forms, spreadsheets and email for 700 active users. Reduced response time by 30% and eliminated 99% of manual errors in key administrative tasks.' },
+      { cargo: 'AI Research Assistant', empresa: 'Fundación Santa Fe de Bogotá', lugar: 'Bogotá', periodo: 'Jan 2025 · Jun 2025', texto: 'Developed AI models for automated uroflowmetry classification using signal processing and frequency analysis, achieving a 75% F1-score and improving diagnostic concordance (κ = 0.77) through standardization protocols.' },
+      { cargo: 'IT and Infrastructure Teaching Assistant', empresa: 'Universidad de los Andes', lugar: 'Bogotá', periodo: 'Jan 2023 · Dec 2025', texto: 'Guided over 270 students across four courses, with emphasis on Communications Infrastructure and IT in Organizations, in labs and tutoring sessions.' },
+    ],
+  },
+  educacion: {
+    palabra: 'CLASS', etiqueta: 'Education', titulo: 'Education and certifications',
+    items: [
+      { programa: 'M.Sc. in Information Technology Architecture', institucion: 'Universidad de los Andes', periodo: 'Aug 2027 · Dec 2028', nota: 'Upcoming', enlace: 'https://sistemas.uniandes.edu.co/es/mati' },
+      { programa: 'M.Sc. in Information Security', institucion: 'Universidad de los Andes', periodo: 'Jan 2026 · Jun 2027', nota: 'In progress', enlace: 'https://sistemas.uniandes.edu.co/es/mesi' },
+      { programa: 'B.Sc. in Systems and Computer Engineering', institucion: 'Universidad de los Andes', periodo: 'Jan 2022 · Dec 2025', nota: 'Undergraduate', enlace: 'https://sistemas.uniandes.edu.co/es/isis' },
+    ],
+    certTitulo: 'Certifications', verPrograma: 'See the program', verCredencial: 'See the credential',
+    certs: [
+      { nombre: 'AWS Certified Cloud Practitioner', enlace: 'https://www.credly.com/badges/0335536a-6a37-45e6-ac84-6d7558712964/linked_in_profile' },
+      { nombre: 'AWS Certified AI Practitioner', enlace: 'https://www.credly.com/badges/7e4e3443-65c3-4a25-8088-2332d350fe2c/linked_in_profile' },
+      { nombre: 'Certified in Cybersecurity (CC)', enlace: 'https://www.credly.com/badges/b74c0840-d7c6-4616-b182-6667972e0996/linked_in_profile' },
+      { nombre: 'Applications of AI for Anomaly Detection', enlace: 'https://learn.nvidia.com/certificates?id=2ol0qUo2SC-aAUuD90S6Sw' },
+    ],
+  },
+  publicaciones: {
+    palabra: 'PAPER', etiqueta: 'Publications', titulo: 'Research', rol: 'Co-author', ver: 'Read the abstract',
+    items: [
+      { titulo: 'AI-Based Platform for Automated Uroflowmetry Curve Morphology Classification', donde: 'ICS-EUS 2025 · Abstract 557', fecha: 'Sep 2025', enlace: 'https://www.ics.org/2025/abstract/557' },
+      { titulo: 'Improving Uroflowmetry Interpretation: Effects of Standardization Sessions on Interobserver Agreement and AI Model Consistency', donde: 'ICS-EUS 2025 · Abstract 551', fecha: 'Sep 2025', enlace: 'https://www.ics.org/2025/abstract/551' },
+    ],
+  },
+  proyectos: {
+    palabra: 'BUILT', etiqueta: 'Projects', titulo: 'What I have built for others', ver: 'Visit the site',
+    items: [
+      { nombre: 'Luxury Smile Architects', texto: 'Dental clinic website and infrastructure.', enlace: 'https://luxurysmilearchitects.eu/' },
+      { nombre: 'Sandra Rodríguez Dental', texto: 'Website and digital presence for a dental practice.', enlace: 'https://www.sandrarodriguezdental.com/' },
+    ],
+  },
+  contacto: {
+    palabra: 'HELLO', etiqueta: 'Contact', titulo: 'Let’s talk',
+    texto: 'For services, collaborations or questions about the content.',
+    whatsapp: 'WhatsApp', correo: 'Email', mensaje: 'Hi Tomás! I saw your website and I’d like to talk.',
+    redes: 'Social', tecnologia: 'Tech', vida: 'Life',
+  },
+  pie: { derechos: 'All rights reserved.', hecho: 'Designed and built by Tomás Rodríguez' },
+  noEncontrada: { palabra: '404', titulo: 'This page does not exist', texto: 'The address may have changed.', volver: 'Back to home' },
+};

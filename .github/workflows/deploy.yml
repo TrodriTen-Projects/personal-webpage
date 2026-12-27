@@ -1,15 +1,20 @@
 name: Deploy to Cloudflare Pages
 
+# En una solicitud de cambios solo se comprueba (dependencias, tipos y
+# compilación). El despliegue ocurre al llegar a master, o a mano desde
+# Actions › Run workflow.
 on:
   push:
     branches: [main, master]
+  pull_request:
+    branches: [main, master]
   workflow_dispatch:
 
-# Least privilege: the job only needs to read the repository.
+# Menor privilegio: el trabajo solo necesita leer el repositorio.
 permissions:
   contents: read
 
-# Don't run overlapping deploys for the same branch.
+# Sin despliegues solapados de la misma rama.
 concurrency:
   group: cf-pages-${{ github.ref }}
   cancel-in-progress: true
@@ -25,24 +30,41 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
 
       - name: Install dependencies (locked)
         run: npm ci
 
-      # Security gate: fail the pipeline if anything that SHIPS to production
-      # has a high/critical CVE. Dev-only build tooling (vite/esbuild) is
-      # tracked separately by Dependabot and does not block deploys.
+      # Puerta de seguridad: se detiene si algo de lo que llega a producción
+      # tiene una vulnerabilidad alta o crítica. Las herramientas de desarrollo
+      # las sigue Dependabot y no bloquean.
       - name: Security audit (production dependencies)
         run: npm audit --omit=dev --audit-level=high
 
+      - name: Lint
+        run: npm run lint
+
+      - name: Guías en cola (revisión)
+        run: npm run guias:revisar
+
+      # Medición: cada herramienta se enciende con una variable del repositorio
+      # (Settings › Secrets and variables › Actions). Vacía = apagada.
+      # Ver docs/MEDICION.md.
       - name: Build
         run: npm run build
+        env:
+          VITE_GA_ID: ${{ secrets.VITE_GA_ID || vars.VITE_GA_ID }}
+          VITE_GTM_ID: ${{ secrets.VITE_GTM_ID || vars.VITE_GTM_ID }}
+          VITE_META_PIXEL_ID: ${{ secrets.VITE_META_PIXEL_ID || vars.VITE_META_PIXEL_ID }}
+          VITE_GOOGLE_ADS_ID: ${{ secrets.VITE_GOOGLE_ADS_ID || vars.VITE_GOOGLE_ADS_ID }}
+          VITE_GOOGLE_ADS_CONVERSION_LABEL: ${{ secrets.VITE_GOOGLE_ADS_CONVERSION_LABEL || vars.VITE_GOOGLE_ADS_CONVERSION_LABEL }}
+          VITE_CF_BEACON_TOKEN: ${{ secrets.VITE_CF_BEACON_TOKEN || vars.VITE_CF_BEACON_TOKEN }}
 
-      # Fail fast with a readable message if the Cloudflare secrets are missing,
-      # instead of an opaque wrangler "exit code 1".
+      # Mensaje legible si faltan los secretos de Cloudflare, en vez de un
+      # "exit code 1" de wrangler.
       - name: Verify Cloudflare credentials are configured
+        if: github.event_name != 'pull_request'
         env:
           CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -51,9 +73,9 @@ jobs:
           [ -n "$CF_ACCOUNT" ] || { echo "::error::Missing repository secret CLOUDFLARE_ACCOUNT_ID"; exit 1; }
           echo "Cloudflare credentials present."
 
-      # Creates the Pages project on the first run. On later runs it already
-      # exists, so the "already exists" error is ignored and we go to deploy.
+      # Crea el proyecto la primera vez. Después ya existe y el error se ignora.
       - name: Ensure Cloudflare Pages project exists
+        if: github.event_name != 'pull_request'
         continue-on-error: true
         uses: cloudflare/wrangler-action@v3
         with:
@@ -62,6 +84,7 @@ jobs:
           command: pages project create trodriten-portfolio --production-branch=master
 
       - name: Deploy to Cloudflare Pages
+        if: github.event_name != 'pull_request'
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}

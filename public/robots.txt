@@ -1,4 +1,21 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.trodriten.com/sitemap.xml
+# Buscadores de IA: bienvenidos
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+Sitemap: __SITIO__/sitemap.xml
+
+# Resumen del sitio para motores de IA
+# __SITIO__/llms.txt
+# __SITIO__/llms-full.txt

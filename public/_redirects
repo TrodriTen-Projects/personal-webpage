@@ -1,2 +1,9 @@
-https://trodriten.com/* https://www.trodriten.com/:splat 301!
-https://trodriten-portfolio.pages.dev/* https://www.trodriten.com/:splat 301!
+# Direcciones de la web anterior
+/about          /sobre-mi        301
+/experience     /experiencia     301
+/education      /educacion       301
+/publications   /publicaciones   301
+/clients        /proyectos       301
+/contact        /contacto        301
+/blog           /                302
+/blog/*         /                302

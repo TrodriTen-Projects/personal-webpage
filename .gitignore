@@ -1,22 +1,21 @@
 node_modules
 dist
+dist-ssr
 *.local
 .DS_Store
 .claude
 .devcontainer
-dist
 
-
-# Environment & secrets - never commit these
 .env
 .env.*
 !.env.example
 
-# Cloudflare / Wrangler
-.wrangler/
-.dev.vars
+.vercel
 
-# Logs & backups
-*.log
-npm-debug.log*
-*.bak
+# Cloudflare Wrangler (secrets locales de la Function + caché)
+.dev.vars*
+.wrangler
+
+# web-studio
+.web-studio/plans/
+.web-studio/audit/
