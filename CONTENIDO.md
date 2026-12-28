@@ -79,3 +79,8 @@ Qué proyectos propios se muestran · fotos reales · frase de marca · aprobar 
 ## Guías nuevas: la cola (27-dic-2026)
 
 Las guías que se publican de aquí en adelante no se escriben en el código. Esperan en `guias/cola/`, en español e inglés, y `npm run guias:publicar` pasa la siguiente a `guias/publicadas/`, una cada dos semanas. Cómo funciona, el formato y las reglas: `guias/LEEME.md`.
+
+## Títulos y descripciones para buscadores
+
+- **Título:** como máximo 60 caracteres con la firma incluida. Si no cabe, `tituloQueCabe()` (en `src/lib/seo.ts`) cambia «| Tomás Rodríguez» por «| trodri.ten» y, si tampoco cabe, quita la firma. Lo que se busca va primero.
+- **Descripción:** entre 110 y 160 caracteres, en los dos idiomas.

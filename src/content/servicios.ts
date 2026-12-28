@@ -43,7 +43,7 @@ export const SERVICIOS: ServicioDetalle[] = [
     nombre: 'Auditoría y cumplimiento: ISO 27001, NIST y SOC 2',
     metaTitle: 'Auditoría ISO 27001, NIST y SOC 2 en Bogotá | Tomás Rodríguez',
     metaDescription:
-      'Preparo a tu empresa para una auditoría de seguridad de la información: análisis de brechas, políticas, evidencias y plan de cierre frente a ISO 27001, NIST y SOC 2. Desde Bogotá.',
+      'Preparo a tu empresa para una auditoría de seguridad de la información: análisis de brechas, políticas, evidencias y plan de cierre. ISO 27001, NIST y SOC 2.',
     resumen: 'Preparo a tu empresa para una auditoría de seguridad de la información y ordeno lo que ya haces frente al marco que te piden.',
     resuelve: [
       'Cuando un cliente, un inversionista o un regulador te pide evidencia de cómo proteges la información, casi nunca falta tecnología: falta orden. Hay controles que existen pero nadie escribió, responsables sin definir y evidencias regadas en correos.',
@@ -119,7 +119,7 @@ export const SERVICIOS: ServicioDetalle[] = [
     nombre: 'Seguridad defensiva para tu empresa',
     metaTitle: 'Seguridad defensiva para empresas en Bogotá | Tomás Rodríguez',
     metaDescription:
-      'Reviso qué tan expuesta está tu empresa, cierro lo más urgente y dejo claro qué se vigila y cómo responder: análisis de vulnerabilidades, endurecimiento y gestión de riesgo. Desde Bogotá.',
+      'Reviso qué tan expuesta está tu empresa, cierro lo más urgente y dejo claro qué se vigila y cómo responder: vulnerabilidades, endurecimiento y riesgo.',
     resumen: 'Reviso qué tan expuesta está tu empresa, cierro lo más urgente y dejo claro qué se vigila y qué hacer si algo pasa.',
     resuelve: [
       'Un incidente no necesita una técnica sofisticada. Basta una contraseña reutilizada, un equipo sin actualizar o un acceso que nadie cerró cuando alguien se fue de la empresa.',
@@ -214,7 +214,7 @@ export const SERVICIOS: ServicioDetalle[] = [
     nombre: 'Arquitectura de redes seguras',
     metaTitle: 'Diseño de redes seguras para empresas en Bogotá | Tomás Rodríguez',
     metaDescription:
-      'Diseño y ordeno la red de tu empresa para que sea segura y pueda crecer: segmentación, reglas entre segmentos, conexión con la nube y documentación clara. Desde Bogotá.',
+      'Diseño y ordeno la red de tu empresa para que sea segura y pueda crecer: segmentación, reglas entre segmentos, conexión con la nube y documentación.',
     resumen: 'Diseño y ordeno la red de tu empresa para que sea segura desde el principio y pueda crecer sin rehacerla.',
     resuelve: [
       'Muchas redes de empresa nacieron para que todo funcionara, no para que fuera seguro: los computadores, los servidores, las cámaras, las impresoras y los invitados comparten el mismo espacio y se ven entre sí. Si un equipo se compromete, el resto queda al alcance.',
